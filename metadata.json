@@ -1,21 +1,21 @@
 {
   "meta": {
     "build": {
-      "build-date": "2026-11-16",
-      "ci-build-number": "1.0.107",
+      "build-date": "2026-12-31",
+      "ci-build-number": "1.0.108",
       "ci-project": "sanipueblo/law-xml",
-      "codified-date": "2026-10-19",
+      "codified-date": "2026-12-14",
       "platform": {
         "reproducible": "false",
-        "version": "2.23.5"
+        "version": "2.24.4"
       },
       "repositories": [
         {
-          "commit": "5e16021ad4b387a3f0cf5168d173f402123b6e18",
+          "commit": "31f3a77cfa510601a2c7b2ca250b07183ed0a718",
           "name": "sanipueblo/law-xml"
         },
         {
-          "commit": "b21d111bf5bb8d1b2876a9d56c4e64fd12d46bda",
+          "commit": "e0648601dafedc30e7b083485e9f29067461f700",
           "name": "sanipueblo/law-xml-codified-preview"
         }
       ],
